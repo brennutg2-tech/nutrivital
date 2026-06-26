@@ -1,0 +1,32 @@
+@import "tailwindcss";
+
+:root {
+  --background: #FFF8F2;
+  --foreground: #2D1B0E;
+  --orange: #FFA552;
+  --pink: #FFAECB;
+  --lilac: #D4AAFF;
+  --blue: #90E0EF;
+  --orange-dark: #E8853A;
+}
+
+@theme inline {
+  --color-background: var(--background);
+  --color-foreground: var(--foreground);
+  --color-orange: var(--orange);
+  --color-pink: var(--pink);
+  --color-lilac: var(--lilac);
+  --color-sky-soft: var(--blue);
+  --font-sans: var(--font-geist-sans);
+  --font-mono: var(--font-geist-mono);
+}
+
+body {
+  background: var(--background);
+  color: var(--foreground);
+  font-family: 'Segoe UI', Arial, Helvetica, sans-serif;
+}
+
+html {
+  scroll-behavior: smooth;
+}

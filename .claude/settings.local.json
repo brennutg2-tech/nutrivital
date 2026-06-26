@@ -1,0 +1,10 @@
+{
+  "permissions": {
+    "allow": [
+      "PowerShell(New-Item -ItemType Directory -Force \"C:\\\\Users\\\\brend\\\\website\\\\src\\\\components\")",
+      "PowerShell(New-Item -ItemType Directory -Force \"C:\\\\Users\\\\brend\\\\website\\\\src\\\\app\\\\tienda\")",
+      "PowerShell(New-Item -ItemType Directory -Force \"C:\\\\Users\\\\brend\\\\website\\\\src\\\\app\\\\planes\")",
+      "PowerShell(New-Item -ItemType Directory -Force \"C:\\\\Users\\\\brend\\\\website\\\\src\\\\app\\\\blog\")"
+    ]
+  }
+}
